@@ -1,0 +1,156 @@
+================================================================
+    APPLICATION DE GESTION DE CAISSE REGIE PHP/POSTGRESQL
+================================================================
+
+Version: 2.0.0
+Date de création: Décembre 2024
+Conversion: JavaScript/localStorage → PHP/PostgreSQL
+
+================================================================
+CONTENU DU PACKAGE
+================================================================
+
+📁 STRUCTURE COMPLETE:
+├── index.php                    # Interface principale
+├── README.md                    # Documentation complète
+├── INSTALL_GUIDE.md            # Guide d'installation
+├── STRUCTURE_PROJET.md         # Structure détaillée
+├── .htaccess                   # Configuration Apache
+│
+├── 📂 api/                     # API REST
+│   ├── transactions.php        # CRUD transactions + virements
+│   ├── comptes.php            # CRUD comptes (caisses/banques)
+│   ├── tiers.php              # CRUD tiers (clients/fournisseurs)
+│   ├── categories.php         # CRUD catégories
+│   └── settings.php           # Configuration + export/import
+│
+├── 📂 classes/                 # Classes métier PHP
+│   ├── Transaction.php        # Logique transactions
+│   ├── Compte.php             # Logique comptes
+│   └── Tiers.php              # Logique tiers
+│
+├── 📂 config/                  # Configuration
+│   ├── database.php           # Connexion PostgreSQL
+│   └── config_example.php     # Exemple configuration
+│
+├── 📂 database/                # Base de données
+│   └── schema.sql             # Structure PostgreSQL complète
+│
+├── 📂 install/                 # Installation Windows
+│   ├── install.bat            # Installation automatique
+│   ├── start_server.bat       # Démarrage serveur
+│   ├── check_requirements.php # Vérification prérequis
+│   ├── create_database.sql    # Création BDD rapide
+│   └── setup_postgresql.sql   # Config PostgreSQL
+│
+└── 📂 js/                      # Frontend JavaScript
+    └── main.js                # Application JavaScript
+
+================================================================
+INSTALLATION RAPIDE
+================================================================
+
+1. PREREQUIS:
+   - PHP 7.4+ avec extensions pgsql, pdo_pgsql, json, mbstring
+   - PostgreSQL 12+
+
+2. INSTALLATION WINDOWS (Automatique):
+   - Extraire le package dans C:\caisse-regie\
+   - Exécuter en admin: install\install.bat
+   - Démarrer: install\start_server.bat
+   - Ouvrir: http://localhost:8080
+
+3. INSTALLATION MANUELLE:
+   - Configurer PostgreSQL
+   - Copier config_example.php → config_local.php
+   - Modifier les paramètres de connexion
+   - Exécuter database/schema.sql
+   - Démarrer le serveur web
+
+================================================================
+FONCTIONNALITES
+================================================================
+
+✅ NOUVELLES FONCTIONNALITES VERSION PHP:
+   🆕 Virement de fonds automatisé
+   🗄️ Base de données PostgreSQL robuste
+   🔐 Sécurité renforcée (validation serveur)
+   📊 Performance optimisée avec index
+   🌐 API REST complète
+   💾 Plus de perte de données
+   🔄 Sauvegarde/restauration avancée
+
+✅ FONCTIONNALITES CONSERVEES:
+   💰 Gestion transactions (recettes/dépenses)
+   🏦 Comptes multiples (caisses/banques)
+   👥 Tiers (clients/fournisseurs)
+   📊 Tableau de bord avec graphiques
+   📈 Rapports personnalisés
+   ⚙️ Configuration flexible
+   🎨 Interface utilisateur identique
+
+================================================================
+SUPPORT
+================================================================
+
+📚 DOCUMENTATION:
+   - README.md: Documentation complète
+   - INSTALL_GUIDE.md: Installation détaillée
+   - STRUCTURE_PROJET.md: Architecture
+
+🔧 OUTILS DE DIAGNOSTIC:
+   - php install/check_requirements.php
+   - Logs dans le dossier logs/
+   - Console navigateur (F12)
+
+🐛 PROBLEMES COURANTS:
+   - Extensions PHP manquantes
+   - PostgreSQL non démarré
+   - Permissions de fichiers
+   - Configuration de connexion
+
+================================================================
+MIGRATION DEPUIS VERSION JAVASCRIPT
+================================================================
+
+Si vous utilisez l'ancienne version localStorage:
+1. Exporter les données (JSON) depuis l'ancienne version
+2. Installer la nouvelle version PHP/PostgreSQL
+3. Importer via Paramètres > Import données
+
+L'interface est identique, seul le stockage change!
+
+================================================================
+SECURITE EN PRODUCTION
+================================================================
+
+🔒 RECOMMANDATIONS:
+   - Utiliser HTTPS avec certificat SSL
+   - Changer les mots de passe par défaut
+   - Activer le firewall PostgreSQL
+   - Sauvegardes régulières automatisées
+   - Mettre APP_DEBUG=false en production
+
+================================================================
+LICENCE ET USAGE
+================================================================
+
+Application développée pour usage professionnel de gestion de caisse.
+Version convertie de JavaScript/localStorage vers PHP/PostgreSQL.
+Conserve toutes les fonctionnalités + nouvelles améliorations.
+
+================================================================
+CONTACT ET ASSISTANCE
+================================================================
+
+En cas de problème:
+1. Consulter INSTALL_GUIDE.md
+2. Vérifier les prérequis avec check_requirements.php
+3. Consulter les logs d'erreur
+4. Tester la connexion PostgreSQL
+
+================================================================
+
+🎉 VOTRE APPLICATION EST PRETE POUR UN USAGE PROFESSIONNEL ! 🎉
+
+================================================================
